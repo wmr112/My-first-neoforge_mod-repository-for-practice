@@ -1,0 +1,13 @@
+{
+  "itemGroup.wmrstestmod": "Example Mod Tab",
+  "block.wmrstestmod.example_block": "Example Block",
+  "item.wmrstestmod.example_item": "Example Item",
+
+  "wmrstestmod.configuration.title": "wmr's test Mod Configs",
+  "wmrstestmod.configuration.section.wmrstestmod.common.toml": "wmr's test Mod Configs",
+  "wmrstestmod.configuration.section.wmrstestmod.common.toml.title": "wmr's test Mod Configs",
+  "wmrstestmod.configuration.items": "Item List",
+  "wmrstestmod.configuration.logDirtBlock": "Log Dirt Block",
+  "wmrstestmod.configuration.magicNumberIntroduction": "Magic Number Text",
+  "wmrstestmod.configuration.magicNumber": "Magic Number"
+}
