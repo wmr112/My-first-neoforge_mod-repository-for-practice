@@ -68,6 +68,9 @@ public class wmrstestMod {
         // Register the commonSetup method for modloading
         modEventBus.addListener(this::commonSetup);
 
+        BLOCKS.register(modEventBus);
+        ITEMS.register(modEventBus);
+
         // Register ourselves for server and other game events we are interested in.
         // Note that this is necessary if and only if we want *this* class (wmrstestMod) to respond directly to events.
         // Do not add this line if there are no @SubscribeEvent-annotated functions in this class, like onServerStarting() below.
