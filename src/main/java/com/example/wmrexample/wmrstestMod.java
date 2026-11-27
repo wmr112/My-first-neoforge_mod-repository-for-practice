@@ -1,5 +1,6 @@
 package com.example.wmrexample;
 
+import net.minecraft.world.level.block.SoundType;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
@@ -31,6 +32,8 @@ import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
+import java.util.function.Supplier;
+
 // The value here should match an entry in the META-INF/neoforge.mods.toml file
 @Mod(wmrstestMod.MODID)
 public class wmrstestMod {
@@ -41,6 +44,23 @@ public class wmrstestMod {
 
     //mod main
 
+    //add block
+    public static final DeferredRegister.Blocks BLOCKS = DeferredRegister.createBlocks("wmrstestmod");
+    public static final DeferredBlock<Block> FIRST_MOD_BLOCK = BLOCKS.register(
+            "first_mod_block",
+            () -> new Block(BlockBehaviour.Properties.of()
+                    .destroyTime(0.0f)
+                    .explosionResistance(1200.0f)
+                    .sound(SoundType.STONE)
+                    .lightLevel(state -> 15)
+            )
+    );
+    //add block item
+    public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(wmrstestMod.MODID);
+    public static final Supplier<BlockItem> FIRST_MOD_BLOCK_ITEM = ITEMS.registerSimpleBlockItem(
+            "first_mod_block",
+            FIRST_MOD_BLOCK, new Item.Properties()
+    );
 
     // The constructor for the mod class is the first code that is run when your mod is loaded.
     // FML will recognize some parameter types like IEventBus or ModContainer and pass them in automatically.
